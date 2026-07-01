@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rijon Portfolio</title>
+
+
+  <link rel="icon" href="portofolio.png" type="icon">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <nav>
+    <div class="logo">Rijon</div>
+    <div class="menu-toggle" onclick="toggleMenu()"><i class="fas fa-bars"></i></div>
+    <div class="menu" id="menu">
+      <a href="#">HOME</a>
+      <a href="#skills">SKILLS</a>
+      <a href="#about">ABOUT</a>
+      <a href="#contact">CONTACT</a>
+    </div>
+  </nav>
+
+  <div class="hero">
+    <img src="rijon.jpeg" alt="Rijon Chandra Swarnakar">
+    <div class="hero-text">
+      <h1>Hello, I'm <span>Rijon Chandra Swarnakar</span></h1>
+      <p class="typing">Web Designer | Developer</p>
+      <button class="btn">View Work</button>
+      <button class="btn">Download CV</button>
+    </div>
+  </div>
+
+  <section id="skills" class="fade">
+    <h2>MY SKILLS</h2>
+    <div class="skills">
+      <div class="card"><span class="percent">95%</span>
+        <h3>HTML</h3>
+        <div class="progress">
+          <div style="width:95%"></div>
+        </div>
+      </div>
+      <div class="card"><span class="percent">75%</span>
+        <h3>CSS</h3>
+        <div class="progress">
+          <div style="width:75%"></div>
+        </div>
+      </div>
+      <div class="card"><span class="percent">25%</span>
+        <h3>JavaScript</h3>
+        <div class="progress">
+          <div style="width:25%"></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="about" class="fade">
+    <h2>ABOUT ME</h2>
+    <div class="about-box">
+      <p>I am <b>Rijon Chandra Swarnakar</b>, a passionate Computer Science student at Daffodil Polytechnic. I
+        specialize in creating modern, responsive and visually attractive websites.</p>
+      <p>I have strong skills in <b>HTML, CSS and UI/UX Design</b>. I love transforming ideas into
+        real-world digital experiences with clean design and smooth user interaction.</p>
+      <p>My goal is to become a professional full-stack developer and work on innovative tech projects that make
+        people's lives easier.</p>
+      <button class="btn">Download CV</button>
+    </div>
+  </section>
+
+  <section id="contact" class="fade">
+    <h2>CONTACT ME</h2>
+    <div class="contact-box">
+      <input type="text" placeholder="Name">
+      <input type="email" placeholder="Email">
+      <textarea placeholder="Message"></textarea>
+      <button class="btn">Send</button>
+      <div class="social">
+        <a href="https://www.facebook.com/Rijon61"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://github.com/Rijon61"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/rijon-swarnaker"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://x.com/RijonSwarnaker"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('menu').classList.toggle('active');
+    }
+
+    const fades = document.querySelectorAll('.fade');
+    window.addEventListener('scroll', () => {
+      fades.forEach(el => {
+        const top = el.getBoundingClientRect().top;
+        if (top < window.innerHeight - 100) {
+          el.classList.add('show');
+        }
+      })
+    })
+  </script>
+
+</body>
+
+</html>

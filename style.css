@@ -1,0 +1,67 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+html{scroll-behavior:smooth}
+body{background:linear-gradient(135deg,#eef2ff,#f0fdfa);overflow-x:hidden;color:#111}
+
+/* NAV */
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 50px;background:#fff;box-shadow:0 8px 20px rgba(0,0,0,.08);position:sticky;top:0;z-index:100}
+.logo{font-weight:700;color:#4f46e5}
+.menu{display:flex;gap:25px}
+.menu a{color:#333;text-decoration:none;font-weight:600;position:center;position:relative}
+.menu a::after{content:'';position:absolute;left:0;bottom:-6px;width:0;height:3px;background:linear-gradient(45deg,#4f46e5,#ec4899);transition:.3s}
+.menu a:hover::after{width:100%}
+
+/* MOBILE MENU */
+.menu-toggle{display:none;font-size:22px;cursor:pointer}
+
+/* HERO */
+.hero{display:flex;flex-wrap:wrap;align-items:center;min-height:100vh; padding:60px 20px}
+.hero img{width:350px;border-radius:20px;box-shadow:0 20px 40px rgba(0,0,0,.15);animation:float 4s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-18px)}}
+.hero-text{flex:1;padding:20px}
+.hero h1{font-size:42px;line-height:1.2}
+.hero span{color:#4f46e5}
+.hero p{margin:20px 0;color:#555;font-size:18px}
+
+.typing{color:#ec4899;font-weight:600;border-right:3px solid #ec4899;white-space:nowrap;overflow:hidden;width:0;animation:typing 4s steps(30,end) infinite alternate}
+@keyframes typing{from{width:0}to{width:260px}}
+
+.btn{padding:12px 25px;border:none;border-radius:30px;color:white;cursor:pointer;margin:5px;background:linear-gradient(45deg,#4f46e5,#ec4899);transition:.3s}
+.btn:hover{transform:scale(1.08)}
+
+section{padding:70px 15px;text-align:center}
+
+/* SKILLS */
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:15px;margin-top:25px}
+.card{background:#fff;padding: 30px;border-radius:15px;box-shadow:0 10px 20px rgba(0,0,0,.1);transition:.4s;position:relative}
+.card:hover{transform:translateY(-8px) scale(1.03)}
+.percent{position:absolute;top:10px;right:15px;font-weight:700;color:#4f46e5;font-size:14px}
+.progress{height:8px;background:#eee;border-radius:20px;margin-top:10px;overflow:hidden}
+.progress div{height:100%;background:linear-gradient(45deg,#4f46e5,#ec4899);animation:grow 2s ease}
+@keyframes grow{from{width:0}}
+
+/* ABOUT */
+.about-box{max-width:800px;margin:auto;background:#fff;padding:25px;border-radius:20px;box-shadow:0 10px 25px rgba(0,0,0,.1)}
+.about-box p{margin:12px 0;color:#444;line-height:1.6;font-size:15px}
+
+/* CONTACT */
+.contact-box{max-width:400px;margin:auto;background:#111827;padding:20px;border-radius:20px;color:white;box-shadow:0 10px 25px rgba(0,0,0,.3)}
+.contact-box input,.contact-box textarea{width:100%;margin:10px 0;padding:10px;border:none;border-radius:10px}
+
+.social{margin-top:15px;display:flex;justify-content:center;gap:12px}
+.social a{color:white;background:#1f2937;padding:10px;border-radius:50%;font-size:16px;transition:.3s}
+.social a:hover{transform:scale(1.2);background:linear-gradient(45deg,#4f46e5,#ec4899)}
+
+/* SCROLL */
+.fade{opacity:0;transform:translateY(40px);transition:1s}
+.fade.show{opacity:1;transform:translateY(0)}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+ .hero{flex-direction:column;text-align:center}
+ .hero img{width:250px;margin-bottom:20px}
+ .hero h1{font-size:28px}
+ .hero p{font-size:15px}
+ .menu{display:none;flex-direction:column;background:#fff;position:absolute;top:60px;right:20px;padding:15px;border-radius:10px;box-shadow:0 10px 20px rgba(0,0,0,.1)}
+ .menu.active{display:flex}
+ .menu-toggle{display:block}
+}
